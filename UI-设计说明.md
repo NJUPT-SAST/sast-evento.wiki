@@ -7,7 +7,6 @@ Token.color 详细见参考，目前只打算接受 MD3 的 color role
 
 一些参考：
 
-- [UI 设计稿](https://www.figma.com/design/NAlBCh2nJBXjfC9rqExaCe/Evento?node-id=0-1&t=bcKsYRVLM6jyyAo4-0)
 - [SurrealismUI 组件库](https://surrealism-all.github.io/SurrealismUI.github.io/)
 - [找不到合适的图标？google font](https://fonts.google.com/icons)
 - [找不到合适的图标？MD icon](https://pictogrammers.com/library/mdi/)

@@ -1,4 +1,8 @@
+开发时请注意：[开发规范](开发规范.md)
+
 前端部分编写请参考：
 
-- [代码说明](https://github.com/NJUPT-SAST/sast-evento/wiki/%E4%BB%A3%E7%A0%81%E8%AF%B4%E6%98%8E)
-- [UI 设计说明](https://github.com/NJUPT-SAST/sast-evento/wiki/UI-%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E)
+- [UI 设计稿](https://www.figma.com/design/NAlBCh2nJBXjfC9rqExaCe/Evento?node-id=0-1&t=bcKsYRVLM6jyyAo4-0)
+- [代码说明](代码说明.md)
+- [UI 设计说明](UI-设计说明.md)
+- [接口说明](接口说明.md)
