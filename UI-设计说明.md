@@ -1,11 +1,16 @@
-请务必在选择颜色和图案的时候使用 Token，如果需要更多颜色/图案，请提交issue，请勿直接修改 Token
+请务必在选择颜色/图标/字体大小/字重时使用 Token，如果需要更多颜色/图案，请提交issue，请勿直接修改 Token
 
 Token.image.icon 用于 icon ，辅助与应用交互，基本上与内容无关  
 Token.image.display 用于轮播图等，展示内容  
 Token.font 详细见参考  
 Token.color 详细见参考，目前只打算接受 MD3 的 color role
 
-一些参考：
+## 参考
+
+- `ui\views\overlay\login.slint`
+- `ui\views\overlay\menu.slint`
+
+## 参考链接
 
 - [什么是 Token](https://m3.material.io/foundations/design-tokens/overview)
 - [SurrealismUI 组件库](https://surrealism-all.github.io/SurrealismUI.github.io/)
